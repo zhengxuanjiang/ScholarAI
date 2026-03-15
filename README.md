@@ -12,7 +12,7 @@
 [![Stars](https://img.shields.io/github/stars/your-org/scholar-ai?style=flat-square&color=gold)](https://github.com/your-org/scholar-ai/stargazers)
 [![Website](https://img.shields.io/badge/website-kyai.cloud-0ea5e9?style=flat-square)](https://kyai.cloud)
 
-[🚀 立即使用](https://kyai.cloud) · [📖 文档](https://kyai.cloud/docs) · [💬 反馈](https://kyai.cloud/feedback) · [⭐ Star 支持我们](#)
+[🚀 立即使用](https://kyai.cloud) ·  [💬 反馈](https://kyai.cloud/feedback) · [⭐ Star 支持我们](#)
 
 ---
 
