@@ -39,7 +39,7 @@ scholar.generate_intro(
 ## ✨ 核心功能
 
 ### 📝 Introduction 智能生成
-- 输入研究摘要，AI 自动分析研究层次结构（背景 → 相关工作 → 挑战 → 方法 → 贡献）
+- 输入研究摘要，AI 自动分析研究层次结构
 - 对接 **OpenAlex** 真实学术数据库，搜索并引用真实文献
 - 支持交互式修改：逐段润色、替换引用、重新生成
 - 一键导出 **Word 文档**，含格式化参考文献列表
@@ -79,31 +79,7 @@ scholar.generate_intro(
 - 集成三大工具：联网搜索 + 代码解释器 + 网页抓取
 - 对话历史持久化，随时恢复上下文
 
----
 
-## 🏗️ 技术架构
-
-```
-scholar-ai/
-├── backend/
-│   ├── app.py               # FastAPI 主入口
-│   ├── api_keys.py          # API Key 轮换池（多 Key 故障转移）
-│   ├── alerts.py            # 系统告警中心（邮件通知管理员）
-│   ├── db.py                # SQLite WAL 模式统一接口
-│   ├── export_docx.py       # DOCX 导出工具
-│   ├── auth/                # JWT 认证 + 登录失败保护
-│   ├── intro/               # Introduction 生成（OpenAlex + DashScope）
-│   ├── review/              # 模拟审稿系统
-│   ├── rebuttal/            # Rebuttal 助手
-│   ├── chart_studio/        # 科研图表（SVG/DOCX/PPTX/LaTeX）
-│   ├── visual_studio/       # 学术视觉工坊
-│   ├── social/              # 社交系统（WebSocket 实时消息）
-│   ├── quota_api/           # 配额管理（4小时周期 + 加油包）
-│   └── health.py            # 健康检查 + 告警触发
-└── frontend/
-    ├── templates/           # Jinja2 HTML 模板
-    └── static/              # CSS / JS / 图片资源
-```
 
 **技术栈：**
 
@@ -127,122 +103,9 @@ scholar-ai/
 - Python 3.10+
 - DashScope API Key（[申请地址](https://dashscope.aliyuncs.com)）
 
-### 安装
 
-```bash
-# 克隆仓库
-git clone https://github.com/your-org/scholar-ai.git
-cd scholar-ai
 
-# 安装依赖
-pip install -r requirements.txt
 
-# 配置环境变量
-cp .env.example .env
-# 编辑 .env，填入你的 API Key
-```
-
-### 配置 `.env`
-
-```env
-# 支持多个 Key，自动故障转移
-DASHSCOPE_API_KEY=sk-key1,sk-key2,sk-key3
-
-# 用 openssl rand -hex 32 生成
-SECRET_KEY=your_super_secret_key
-
-# 生产环境填写你的域名
-CORS_ORIGINS=https://your-domain.com
-
-# SMTP 邮件配置（用于验证码和告警通知）
-SMTP_EMAIL=your@email.com
-SMTP_PASSWORD=your_smtp_password
-
-# 超级管理员账号（逗号分隔）
-ADMIN_USERS=admin
-```
-
-### 启动
-
-```bash
-# 开发模式
-python run.py --reload
-
-# 生产模式
-python run.py --host 0.0.0.0 --port 8000
-```
-
-访问 `http://localhost:8000` 即可使用。首次启动自动创建默认管理员账号 `admin / admin123`（**请立即修改密码**）。
-
-### Docker 部署
-
-```bash
-docker build -t scholar-ai .
-docker run -d -p 8000:8000 --env-file .env scholar-ai
-```
-
----
-
-## 💰 商业化设计
-
-ScholarAI 内置完整的 SaaS 商业化基础设施：
-
-| 功能 | 说明 |
-|------|------|
-| 四档套餐 | 免费 / 基础(¥29) / 专业(¥39) / 尊享(¥99) |
-| 配额系统 | 4小时重置周期 + 加油包 + 奖励额度 |
-| 订单管理 | 创建订单 → 用户支付 → 管理员审核 → 自动开通 |
-| 邀请系统 | 邀请码 + 双向奖励 |
-| 积分体系 | 签到 / 邀请 / 积分兑换额度 |
-| 站内信 | 管理员消息 / 广播 / 优惠券推送 |
-| 管理后台 | 用户管理 / 数据仪表盘 / 健康监控 |
-
----
-
-## 🔒 安全特性
-
-- **JWT 认证**：30天 Token，支持刷新
-- **登录保护**：同 IP 连续失败 5 次锁定 15 分钟
-- **速率限制**：登录 10次/分钟，注册 5次/分钟
-- **CORS 配置**：精确白名单，禁止通配符
-- **API Key 池**：多 Key 轮换，单 Key 欠费自动切换
-- **告警系统**：数据库故障/磁盘不足/API Key 全失效时邮件通知管理员
-- **SQLite WAL**：写操作不阻塞读，启动时自动清理过期文件
-
----
-
-## 📊 系统监控
-
-```bash
-# 公开健康检查（适合 UptimeRobot / 宝塔监控）
-GET /health
-→ {"status": "ok", "timestamp": "2025-03-15T10:00:00", "version": "6.0.0"}
-
-# 详细检查（管理员）
-GET /api/health
-→ 数据库延迟 · 磁盘使用率 · API Key 状态 · 最近1小时调用量
-
-# 主动检查并触发告警（管理员）
-GET /api/health/check
-→ 检测到问题时自动发送邮件给所有管理员
-```
-
----
-
-## 🔧 管理工具
-
-```bash
-# 命令行管理工具
-python manage.py add-admin zxj          # 设置管理员
-python manage.py remove-admin username  # 取消管理员
-python manage.py list-admins            # 查看管理员列表
-python manage.py set-password admin     # 重置密码（交互式）
-python manage.py list-users --plan pro  # 列出专业版用户
-python manage.py gen-secret             # 生成随机 SECRET_KEY
-python manage.py check-config           # 检查配置完整性
-```
-
----
 
 ## 📈 路线图
 
