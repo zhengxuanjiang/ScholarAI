@@ -2,7 +2,6 @@
 
 <br>
 <img src="https://kyai.cloud/static/img/favicon.svg" width="80" height="80" alt="ScholarAI Logo">
-<img src="https://kyai.cloud/static/img/og-cover.png" alt="ScholarAI Banner" width="800">
 
 <br><br>
 
