@@ -1,157 +1,281 @@
 <div align="center">
 
-<img src="https://kyai.cloud/static/img/favicon.svg" width="80" height="80" alt="ScholarAI Logo">
+<br>
 
-# ScholarAI
+<img src="https://kyai.cloud/static/img/og-cover.png" alt="ScholarAI Banner" width="800">
 
-**让每一位研究者都拥有顶级 AI 助手**
+<br><br>
 
-[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![Python](https://img.shields.io/badge/python-3.10+-brightgreen?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![Stars](https://img.shields.io/github/stars/your-org/scholar-ai?style=flat-square&color=gold)](https://github.com/your-org/scholar-ai/stargazers)
-[![Website](https://img.shields.io/badge/website-kyai.cloud-0ea5e9?style=flat-square)](https://kyai.cloud)
+<h1>
+  <img src="https://img.shields.io/badge/Scholar-AI-0ea5e9?style=for-the-badge&logoColor=white" height="36">
+</h1>
 
-[🚀 立即使用](https://kyai.cloud) ·  [💬 反馈](https://kyai.cloud/feedback) · [⭐ Star 支持我们](#)
+<h3>AI-Powered Academic Research Platform</h3>
+<p><strong>让每一位研究者都拥有 AI 顶级助手</strong></p>
+
+<br>
+
+<a href="https://kyai.cloud"><img src="https://img.shields.io/badge/🌐_Try_Now-kyai.cloud-0ea5e9?style=flat-square&labelColor=04080f" height="28"></a>
+&nbsp;
+<a href="https://github.com/zhengxuanjiang/ScholarAI"><img src="https://img.shields.io/github/stars/zhengxuanjiang/ScholarAI?style=flat-square&logo=github&label=Stars&color=f59e0b&labelColor=04080f" height="28"></a>
+&nbsp;
+<img src="https://img.shields.io/badge/Status-Live_✓-22d3ee?style=flat-square&labelColor=04080f" height="28">
+&nbsp;
+<img src="https://img.shields.io/badge/License-Proprietary-64748b?style=flat-square&labelColor=04080f" height="28">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Python-FastAPI-3572A5?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/AI-Qwen3--Max-22d3ee?style=flat-square">
+<img src="https://img.shields.io/badge/AI-Gemini_Pro-6ee7b7?style=flat-square">
+<img src="https://img.shields.io/badge/AI-GPT--4o-a78bfa?style=flat-square">
+<img src="https://img.shields.io/badge/Data-OpenAlex-f59e0b?style=flat-square">
+<img src="https://img.shields.io/badge/Realtime-WebSocket-ef4444?style=flat-square">
+
+<br><br>
+
+[🌐 Website](https://kyai.cloud) · [📖 English](#-english-documentation) · [📖 中文](#-中文文档) · [💬 Feedback](https://github.com/zhengxuanjiang/ScholarAI/issues)
+
+<br>
 
 ---
+
+<table>
+<tr>
+<td align="center" width="150"><br><h1>📝</h1><b>Introduction<br>Generator</b><br><sub>Auto-cite real papers</sub><br><br></td>
+<td align="center" width="150"><br><h1>🔬</h1><b>Simulated<br>Peer Review</b><br><sub>3 AI reviewers</sub><br><br></td>
+<td align="center" width="150"><br><h1>💬</h1><b>Rebuttal<br>Assistant</b><br><sub>Point-by-point</sub><br><br></td>
+<td align="center" width="150"><br><h1>📊</h1><b>Chart<br>Studio</b><br><sub>SVG/PPTX/LaTeX</sub><br><br></td>
+<td align="center" width="150"><br><h1>🎨</h1><b>Visual<br>Workshop</b><br><sub>AI figures</sub><br><br></td>
+<td align="center" width="150"><br><h1>📄</h1><b>PDF<br>Analysis</b><br><sub>Vision model</sub><br><br></td>
+</tr>
+</table>
 
 </div>
 
-## 什么是 ScholarAI？
+> **ScholarAI** is not another generic AI writing tool. It's a **complete academic research platform** built from the ground up for PhD students, postdocs, professors, and research teams. Every feature targets a real pain point in the publish-or-perish academic workflow.
 
-ScholarAI 是一个面向学术研究者的全能 AI 平台，专为博士生、学者和科研团队设计。
+<br>
 
-与通用 AI 助手不同，ScholarAI 深度理解学术工作流：从 Introduction 撰写到模拟审稿，从 Rebuttal 回复到科研图表生成，每一个功能都针对真实的学术痛点精心打磨。
+## 🔥 Why ScholarAI?
 
-```python
-# 一行调用，生成完整 Introduction
-scholar.generate_intro(
-    abstract="We propose a novel transformer architecture...",
-    references=24,   # 自动搜索真实文献
-    layers=5         # 研究层次自动分析
-)
-# → 1,847 words · 24 citations · APA formatted
+<table>
+<tr>
+<td>
+
+### The Problem
+
+- Spending **weeks** gathering literature for Introduction
+- Getting **desk-rejected** for avoidable issues
+- Writing **47 rebuttal responses** under deadline
+- Creating figures with **clunky tools**
+- No way to **preview** reviewer reactions
+
+</td>
+<td>
+
+### The Solution
+
+- AI generates Introduction with **20+ real citations** in minutes
+- **3 AI reviewers** catch weaknesses before submission
+- **Point-by-point rebuttal** with strategy suggestions
+- **AI charts** → export SVG/PPTX/LaTeX instantly
+- **Simulated review** aligned with NeurIPS/ICLR standards
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## ✨ Features
+
+### 📝 Introduction Generator
+
+Paste your abstract → AI searches **OpenAlex** (250M+ works) → Generates multi-paragraph Introduction with **real, verifiable citations** (DOI included) → One-click **Word export**
+
+- Every citation verifiable with real DOI, authors, journal
+- 3-8 layer hierarchical paragraph generation
+- Auto-validates citation consistency
+
+### 🔬 Simulated Peer Review
+
+Upload PDF → **3 AI reviewers** evaluate from different angles → Structured feedback + Meta-Review + improvement plan
+
+```
+Reviewer 1 (Methodology):  6/10 Weak Accept — "Lacks ablation studies..."
+Reviewer 2 (Novelty):      7/10 Accept — "Novel contribution..."
+Meta-Review: Borderline Accept → [1] Add ablation [2] Expand related work
 ```
 
----
+### 💬 Rebuttal Assistant
 
-## ✨ 核心功能
+Parse reviewer comments → Auto-structure as `R1.Q1`, `R2.Q3`... → Suggest strategy per point (accept/refute/partial) → Literature search → **Word export** (CN & EN)
 
-### 📝 Introduction 智能生成
-- 输入研究摘要，AI 自动分析研究层次结构
-- 对接 **OpenAlex** 真实学术数据库，搜索并引用真实文献
-- 支持交互式修改：逐段润色、替换引用、重新生成
-- 一键导出 **Word 文档**，含格式化参考文献列表
+### 📊 Chart Studio
 
-### 🔬 模拟审稿系统
-- 模拟顶会多 Reviewer 并行评审（Area Chair + 3 Reviewers）
-- 自动分析论文结构、实验设计、相关工作
-- 生成 **Meta-Review** 和量化评分（Soundness / Presentation / Contribution）
-- 提前发现潜在问题，大幅提升录用率
+Describe data in natural language → AI generates chart → Export **SVG / DOCX / PPTX / LaTeX** → Iterate through conversation
 
-### 💬 Rebuttal 助手
-- 解析审稿意见，自动识别 Major/Minor 问题
-- 为每条意见推荐回复策略（承认 / 反驳 / 实验 / 文献支持）
-- 流式 AI 对话，实时讨论最优回复
-- 一键生成完整 **Point-by-Point Rebuttal**，支持中英双语 Word 导出
+### 🎨 Visual Workshop
 
-### 📊 科研图表工作室
-| 功能 | 说明 |
-|------|------|
-| AI 对话生成图表 | 描述你想要的图表，AI 直接生成 |
-| 多格式导出 | SVG · DOCX · PPTX · LaTeX 三线表 |
-| 学术预设模板 | 折线图、柱状图、散点图、混淆矩阵等 |
-| 代码输出 | 同步生成 matplotlib / pgfplots 代码 |
+AI generates scientific figures: flowcharts, architecture diagrams, molecular structures → Multiple models (Gemini/GPT-4o/Qwen) → **Reference image mode**: upload sketch → polished figure
 
-### 🖼️ 学术视觉工坊
-- AI 生成论文配图、实验流程图、概念示意图
-- 支持按套餐分级的云端图片存储（50MB–2GB）
-- 自动清理过期图片，节省存储
+### 📄 PDF Analysis · ✍️ Writing Assistant · 👥 Social Hub
 
-### 📄 PDF 深度分析
-- **VisionPDFExtractorX**：使用多模态视觉模型提取 PDF 全文（含图表、公式）
-- 智能问答：针对论文内容的精准 QA
-- 支持上传用于 Rebuttal 的审稿意见 PDF
+Vision-model PDF extraction (figures+tables) · Deep thinking + web search + code execution · Group chat with @AI, content sharing, real-time WebSocket
 
-### 🤖 AI 写作助手
-- 多模式支持：写作润色 / 英文翻译 / 方法解释 / 实验分析
-- 集成三大工具：联网搜索 + 代码解释器 + 网页抓取
-- 对话历史持久化，随时恢复上下文
+<br>
 
+## ⚡ Quick Start
 
-
-**技术栈：**
-
-| 层级 | 技术 |
-|------|------|
-| 后端框架 | FastAPI + Uvicorn |
-| AI 引擎 | DashScope (通义千问) · 多 Key 轮换池 |
-| 学术数据库 | OpenAlex API |
-| 数据存储 | SQLite (WAL 模式) · 多库隔离 |
-| 认证 | JWT · bcrypt · 失败次数保护 |
-| 文档生成 | python-docx · python-pptx |
-| 实时通信 | WebSocket |
-| 部署 | Docker · Nginx 反向代理 |
-
----
-
-## 🚀 快速开始
-
-### 环境要求
-
-- Python 3.10+
-- DashScope API Key（[申请地址](https://dashscope.aliyuncs.com)）
-
-
-
-
-
-## 📈 路线图
-
-- [x] Introduction 生成 v2（OpenAlex 真实引用）
-- [x] 模拟审稿系统（多 Reviewer + Meta-Review）
-- [x] Rebuttal 助手（交互式 + Word 导出）
-- [x] 科研图表工作室（SVG/DOCX/PPTX/LaTeX）
-- [x] 学术视觉工坊（AI 生图）
-- [x] 社交系统（群组 + WebSocket）
-- [x] API Key 轮换池 + 告警系统
-- [x] DOCX 一键导出（Introduction / 审稿报告 / Rebuttal）
-- [ ] 团队协作空间
-- [ ] 文献管理器（Zotero 同步）
-- [ ] 论文查重预检
-- [ ] 移动端 App
-- [ ] 私有化部署版本
-
----
-
-## 🤝 贡献
-
-欢迎 Issue 和 Pull Request！
-
-```bash
-# 开发流程
-git checkout -b feature/your-feature
-# ... 开发 ...
-git commit -m "feat: add amazing feature"
-git push origin feature/your-feature
-# 提交 PR
+```
+1. Visit https://kyai.cloud → Register (30 sec, free)
+2. Choose mode → Introduction / Review / Chart / Visual
+3. Input → Paste abstract, upload PDF, or describe task
+4. Export → Word / SVG / PPTX
 ```
 
----
+<br>
 
-## 📄 许可证
+## 💰 Pricing
 
-[MIT License](LICENSE) · © 2025 ScholarAI
+| | Free | Basic | Pro ⭐ | Ultimate |
+|:--|:--:|:--:|:--:|:--:|
+| **Price** | ¥0 | ¥29/mo | ¥39/mo | ¥99/mo |
+| **Credits/4h** | 5 | 50 | 100 | 300 |
+| Introduction | ✅ | ✅ | ✅ | ✅ |
+| Simulated Review | — | — | ✅ | ✅ |
+| Rebuttal | — | — | ✅ | ✅ |
+| Visual Workshop | — | — | ✅ | ✅ |
+
+<br>
+
+## 🏗️ Architecture
+
+```
+┌──────────────────────────────────────────────────┐
+│               Nginx (TLS 1.3 · HSTS)             │
+├──────────┬──────────┬──────────┬─────────────────┤
+│  Static  │   SSE    │    WS    │    REST API     │
+├──────────┴──────────┴──────────┴─────────────────┤
+│            FastAPI (Python 3.11+)                 │
+├──────────┬──────────┬────────────────────────────┤
+│ Auth JWT │  Quota   │  Intro/Review/Chart/Visual  │
+├──────────┴──────────┴────────────────────────────┤
+│  Qwen3-Max · Qwen-VL · Gemini · GPT-4o          │
+├──────────────────────────────────────────────────┤
+│  SQLite (WAL) · OpenAlex API · File Storage       │
+└──────────────────────────────────────────────────┘
+```
+
+<br>
+
+## 🗺️ Roadmap
+
+- [x] Introduction Generator with real citations
+- [x] Multi-role Simulated Peer Review
+- [x] Rebuttal Assistant with Word export
+- [x] Chart Studio (SVG/PPTX/LaTeX)
+- [x] Academic Visual Workshop
+- [x] Social Hub with group chat
+- [ ] Team workspace & collaboration
+- [ ] Browser extension
+- [ ] API access
+- [ ] Literature review generator
+
+<br>
+
+## 🙏 Acknowledgments
+
+<table>
+<tr>
+<td align="center" width="120"><br><a href="https://openalex.org/"><b>OpenAlex</b></a><br><sub>250M+ academic works</sub><br><br></td>
+<td align="center" width="120"><br><a href="https://dashscope.aliyun.com/"><b>DashScope</b></a><br><sub>Qwen AI models</sub><br><br></td>
+<td align="center" width="120"><br><a href="https://fastapi.tiangolo.com/"><b>FastAPI</b></a><br><sub>Web framework</sub><br><br></td>
+<td align="center" width="120"><br><a href="https://pymupdf.readthedocs.io/"><b>PyMuPDF</b></a><br><sub>PDF extraction</sub><br><br></td>
+<td align="center" width="120"><br><a href="https://python-docx.readthedocs.io/"><b>python-docx</b></a><br><sub>Word generation</sub><br><br></td>
+<td align="center" width="120"><br><a href="https://katex.org/"><b>KaTeX</b></a><br><sub>Math rendering</sub><br><br></td>
+</tr>
+</table>
+
+Also: [python-pptx](https://python-pptx.readthedocs.io/) · [python-jose](https://github.com/mpdavis/python-jose) · [bcrypt](https://github.com/pyca/bcrypt) · [highlight.js](https://highlightjs.org/) · [marked.js](https://marked.js.org/) · [Pillow](https://pillow.readthedocs.io/)
 
 ---
 
 <div align="center">
 
-**如果 ScholarAI 对你的科研有帮助，请给我们一个 ⭐**
+# 📖 中文文档
 
-*让更多研究者发现这个工具*
+</div>
 
-[🚀 立即使用 ScholarAI](https://kyai.cloud)
+## ScholarAI 是什么？
+
+**专为学术研究者打造的全能 AI 平台。** 与通用 AI 不同，ScholarAI 深度理解学术工作流的每个环节。
+
+<table>
+<tr>
+<td>
+
+### 😩 你的痛点
+
+- Introduction 写了**两周**还在找文献
+- 投稿前**不知道审稿人怎么看**
+- 收到 **47 条意见**，deadline 前疯狂写 Rebuttal
+- 画图排版**调半天**
+
+</td>
+<td>
+
+### ✨ ScholarAI 方案
+
+- **3 分钟**生成 Introduction，20+ 篇真实文献引用
+- **3 位 AI 审稿人**帮你提前发现弱点
+- 逐条分析意见，**建议策略** + 文献支持
+- 自然语言 → AI 图表 → **SVG/PPTX/LaTeX**
+
+</td>
+</tr>
+</table>
+
+**🔗 [https://kyai.cloud](https://kyai.cloud)** — 30 秒注册，免费使用，无需信用卡
+
+---
+
+### 功能一览
+
+| 功能 | 说明 | 亮点 |
+|------|------|------|
+| 📝 **Introduction 生成** | 输入摘要 → 检索真实文献 → 生成带引用的 Introduction | 引用含 DOI，来自 OpenAlex |
+| 🔬 **模拟审稿** | 上传 PDF → 3 位 AI Reviewer 并行评审 | 视觉模型读图表，对齐顶会标准 |
+| 💬 **Rebuttal 助手** | 解析意见 → 逐条策略 → Word 导出 | 中英文双版 |
+| 📊 **科研图表** | 自然语言 → AI 生成图表 → 多格式导出 | 10+ 种图表类型 |
+| 🎨 **视觉工坊** | AI 生成学术配图 / 参考图增强 | Gemini/GPT-4o/千问 |
+| 📄 **PDF 分析** | 视觉模型提取全文 → 智能问答 | 含图表公式 |
+| ✍️ **写作助手** | 深度思考 + 联网搜索 + 代码执行 | 上下文感知 |
+| 👥 **学术社交** | 群聊 + @AI + 内容分享 | WebSocket 实时 |
+
+---
+
+### 鸣谢
+
+| 项目 | 贡献 |
+|------|------|
+| [**OpenAlex**](https://openalex.org/) | 2.5 亿+ 学术元数据 |
+| [**通义大模型**](https://dashscope.aliyun.com/) | 千问系列 AI 模型 |
+| [**FastAPI**](https://fastapi.tiangolo.com/) | Web 框架 |
+| [**PyMuPDF**](https://pymupdf.readthedocs.io/) · [**python-docx**](https://python-docx.readthedocs.io/) · [**KaTeX**](https://katex.org/) | PDF/文档/数学渲染 |
+
+---
+
+<div align="center">
+
+**Website** → [kyai.cloud](https://kyai.cloud) · **Email** → support@kyai.cloud · **GitHub** → [zhengxuanjiang/ScholarAI](https://github.com/zhengxuanjiang/ScholarAI)
+
+<br>
+
+**⭐ If ScholarAI helps your research, please Star this repo!**<br>
+**⭐ 如果 ScholarAI 对你有帮助，请点个 Star！**
+
+<sub>Made with ♦ for researchers worldwide · © 2025 ScholarAI</sub>
 
 </div>
